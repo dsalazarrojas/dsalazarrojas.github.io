@@ -35,9 +35,19 @@ LinkedIn: [https://linkedin.com/in/daniel-salazar-0009742](https://linkedin.com/
 
 # New features and requests
 
-Please help us make this product better by contacting us and telling us your priorities for this app. Or help us by completing this survey online which will take less than five minutes and let us know what you need from this app.
+Please help us make this product better by requesting a new feature or custom project.
 
-[https://www.surveymonkey.com/r/3MT6MYT](https://www.surveymonkey.com/r/3MT6MYT)
+<!-- GIC_FORMS_MANAGED_START -->
+### Request a new feature or custom project
+
+Tell us what you need for GIC Collect or a related custom project.
+
+[Open the GIC request form](https://f.gic.mx/f/q32pofm5)
+
+<div style="width:100%; height:clamp(640px, 82vh, 900px); position:relative; overflow:hidden;">
+<iframe src="https://f.gic.mx/f/q32pofm5" title="GIC request form for new features and custom projects" loading="lazy" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; border: 0;"></iframe>
+</div>
+<!-- GIC_FORMS_MANAGED_END -->
 
 # Our professional services
 
@@ -48,9 +58,15 @@ We can help you with:
 - Creation and/or customization of any survey for the GIC Collect for IOS or ODK Collect apps.
 - Export data directly from the Collect apps to a sql db.
 
-[https://www.surveymonkey.com/r/3MT6MYT](https://www.surveymonkey.com/r/3MT6MYT)
+<!-- GIC_SERVICES_FORM_START -->
+### GIC Services Interest Form
+
+[Open the GIC Services Interest Form](https://f.gic.mx/f/mrtaa1ys)
+
+<div style="width:100%; height:clamp(900px, 105vh, 1200px); position:relative; overflow:hidden;">
+<iframe src="https://f.gic.mx/f/mrtaa1ys" title="GIC Services Interest Form" loading="lazy" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; border: 0;"></iframe>
+</div>
+<!-- GIC_SERVICES_FORM_END -->
 
 We are a company with experience making changes to existing surveys, developing new ones and making changes to the android version and will be able to also make changes to the ios version as well. Let us know if you need any custom work or functions on either of those two platforms. We will be happy to help you. Contact us at [collect@gic.mx](mailto:collect@gic.mx) for anything related to customizations to the gic collect or odk collect versions.
-
-
 

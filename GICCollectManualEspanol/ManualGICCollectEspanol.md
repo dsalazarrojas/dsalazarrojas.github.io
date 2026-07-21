@@ -85,13 +85,3 @@ Seleccionar despues el botón de aceptar. En este momento la aplicación intenta
 
 Los errores comunes son haber escrito mal la dirección del servidor o el usuario o el password. Por favor revise estos datos. El otro problema es cuando no existe una conexión confiable a internet, revise que este conectado a internet y que funcione correctamente. 
 
-
-[What's new](https://gic.mx/What's%20new.html)
-[All current features](https://gic.mx/GIC%20Collect%20features.html)
-[Contact us](https://gic.mx/Contact-Us.html)
-[Privacy Policy](https://gic.mx/Privacy-Policy.html)
-[Training Course](https://gic.mx/GIC%20Collect%20for%20IOS%20Compatible%20with%20ODK%20Training%20Course.html)
-[Manual (English)](https://gic.mx/GICCollectManualEnglish/ManualGICCollectEnglish.html)
-[Manual (Español)](https://gic.mx/GICCollectManualEspanol/ManualGICCollectEspanol.html)
-
-

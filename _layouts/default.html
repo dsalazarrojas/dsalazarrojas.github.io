@@ -53,12 +53,53 @@
     <!-- FOOTER  -->
     <div id="footer_wrap" class="outer">
       <footer class="inner">
+        <nav class="gic-footer-nav">
+          <a href="{{ "What's%20new.html" | relative_url }}">What's new</a>
+          <a href="{{ 'GIC%20Collect%20features.html' | relative_url }}">All current features</a>
+          <a href="{{ 'Contact-Us.html' | relative_url }}">Contact us</a>
+          <a href="{{ 'Privacy-Policy.html' | relative_url }}">Privacy Policy</a>
+          <a href="{{ 'GIC%20Collect%20for%20IOS%20Compatible%20with%20ODK%20Training%20Course.html' | relative_url }}">Training Course</a>
+          <a href="{{ 'GICCollectManualEnglish/ManualGICCollectEnglish.html' | relative_url }}">Manual (English)</a>
+          <a href="{{ 'GICCollectManualEspanol/ManualGICCollectEspanol.html' | relative_url }}">Manual (Español)</a>
+        </nav>
         {% if site.github.is_project_page %}
         <p class="copyright">{{ site.title | default: site.github.repository_name }} maintained by <a href="{{ site.github.owner_url }}">{{ site.github.owner_name }}</a></p>
         {% endif %}
-        <p>Published with <a href="https://pages.github.com">GitHub Pages</a></p>
+        <p class="gic-footer-credit">Published by GIC</p>
       </footer>
     </div>
+
+    <script>
+      // Group each heading and the content that follows it (up to the next
+      // top-level heading) into a single card, instead of framing every
+      // paragraph/list/div individually.
+      (function () {
+        var content = document.querySelector('.content-cards');
+        if (!content) return;
+
+        var sections = [];
+        var current = null;
+
+        Array.prototype.slice.call(content.childNodes).forEach(function (node) {
+          var isWhitespace = node.nodeType === 3 && !node.textContent.trim();
+          if (isWhitespace) {
+            content.removeChild(node);
+            return;
+          }
+          var isHeading = node.nodeType === 1 && /^H[1-4]$/.test(node.tagName);
+          if (isHeading || !current) {
+            current = document.createElement('div');
+            current.className = 'gic-section';
+            sections.push(current);
+          }
+          current.appendChild(node);
+        });
+
+        sections.forEach(function (section) {
+          content.appendChild(section);
+        });
+      })();
+    </script>
 
     {% if site.google_analytics %}
       <script async src="https://www.googletagmanager.com/gtag/js?id={{ site.google_analytics }}"></script>

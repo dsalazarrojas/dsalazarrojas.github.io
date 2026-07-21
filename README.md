@@ -128,12 +128,3 @@ Users are the data controllers of the data they collect using GIC Collect and ar
 HOW DO WE PROTECT YOUR DATA?
 GIC Collect is committed to protecting the data you entrust to us. We employ industry standard best practices (both technical and administrative) to protect against unauthorized access of your data. We cannot guarantee, however, its absolute security. To protect from loss of data, we recommend frequent system and incremental backups of your device which should stored encrypted in various locations. To further protect your data, we encourage you to never to share your login information and to change your passwords regularly. 
 
-[What's new](https://gic.mx/What's%20new.html)
-[All current features](https://gic.mx/GIC%20Collect%20features.html)
-[Contact us](https://gic.mx/Contact-Us.html)
-[Privacy Policy](https://gic.mx/Privacy-Policy.html)
-[Training Course](https://gic.mx/GIC%20Collect%20for%20IOS%20Compatible%20with%20ODK%20Training%20Course.html)
-[Manual (English)](https://gic.mx/GICCollectManualEnglish/ManualGICCollectEnglish.html)
-[Manual (Español)](https://gic.mx/GICCollectManualEspanol/ManualGICCollectEspanol.html)
-
-

@@ -73,12 +73,3 @@ After you enter the server data select the accept button. The application will t
 
 The most common error are to have the address wrong, or the user or password. The other most common error is to have a connection error, please also check your connectivity. 
 
-
-[What's new](https://gic.mx/What's%20new.html)
-[All current features](https://gic.mx/GIC%20Collect%20features.html)
-[Contact us](https://gic.mx/Contact-Us.html)
-[Privacy Policy](https://gic.mx/Privacy-Policy.html)
-[Training Course](https://gic.mx/GIC%20Collect%20for%20IOS%20Compatible%20with%20ODK%20Training%20Course.html)
-[Manual (English)](https://gic.mx/GICCollectManualEnglish/ManualGICCollectEnglish.html)
-[Manual (Español)](https://gic.mx/GICCollectManualEspanol/ManualGICCollectEspanol.html)
-
