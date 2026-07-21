@@ -82,7 +82,7 @@ Both versions are intentionally available so you can compare their visual presen
 
 [Open the new GIC-hosted version](https://f.gic.mx/f/q32pofm5)
 
-<div style="position: relative; width: 100%; padding-bottom: 66.67%; height: 0; overflow: hidden;">
+<div style="width:100%; height:clamp(640px, 82vh, 900px); position:relative; overflow:hidden;">
 <iframe src="https://f.gic.mx/f/q32pofm5" title="New GIC-hosted version for comparison" loading="lazy" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; border: 0;"></iframe>
 </div>
 <!-- GIC_FORMS_MANAGED_END -->
