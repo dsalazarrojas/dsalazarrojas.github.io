@@ -75,6 +75,18 @@ Please help us make this product better by contacting us and telling us your pri
 
 [https://www.surveymonkey.com/r/3MT6MYT](https://www.surveymonkey.com/r/3MT6MYT)
 
+<!-- GIC_FORMS_MANAGED_START -->
+### New GIC-hosted version for comparison
+
+Both versions are intentionally available so you can compare their visual presentation.
+
+[Open the new GIC-hosted version](https://f.gic.mx/f/q32pofm5)
+
+<div style="position: relative; width: 100%; padding-bottom: 66.67%; height: 0; overflow: hidden;">
+<iframe src="https://f.gic.mx/f/q32pofm5" title="New GIC-hosted version for comparison" loading="lazy" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; border: 0;"></iframe>
+</div>
+<!-- GIC_FORMS_MANAGED_END -->
+
 # Our professional services
 
 We can help you with:
@@ -85,6 +97,8 @@ We can help you with:
 - Export data directly from the Collect apps to a sql db.
 
 [https://www.surveymonkey.com/r/3MT6MYT](https://www.surveymonkey.com/r/3MT6MYT)
+
+[New GIC version for comparison](https://f.gic.mx/f/q32pofm5)
 
 We are a company with experience making changes to existing surveys, developing new ones and making changes to the android version and will be able to also make changes to the ios version as well. Let us know if you need any custom work or functions on either of those two platforms. We will be happy to help you. Contact us at [collect@gic.mx](mailto:collect@gic.mx) for anything related to customizations to the gic collect or odk collect versions.
 
@@ -117,7 +131,6 @@ GIC Collect is committed to protecting the data you entrust to us. We employ ind
 [Training Course](https://gic.mx/GIC%20Collect%20for%20IOS%20Compatible%20with%20ODK%20Training%20Course.html)
 [Manual (English)](https://gic.mx/GICCollectManualEnglish/ManualGICCollectEnglish.html)
 [Manual (Español)](https://gic.mx/GICCollectManualEspanol/ManualGICCollectEspanol.html)
-
 
 
 
