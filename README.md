@@ -1,4 +1,11 @@
-# GIC Collect for IOS compatible with (Open Data Kit) ODK Collect 
+---
+title: "GIC Collect — ODK Collect for iOS (iPhone & iPad) & XLSForm Suite"
+description: "Download GIC Collect for iPhone & iPad: offline ODK Collect & KoboToolbox compatible app with XLSForm support, plus GIC XLSForm Creation, Recovery, and 84,000+ free form templates."
+---
+
+# GIC Collect for iOS — Compatible with ODK Collect & XLSForms
+
+[Download GIC Collect (App Store)](https://apps.apple.com/us/app/gic-collect/id1485932698) · [84,000+ Free XLSForm Templates](https://forms.gic.mx/?utm_source=gic_mx&utm_medium=home) · [Télécharger ODK Collect pour iPhone (FR)](https://gic.mx/Odk-Collect-for-IOS/telecharger-odk-collect-iphone.html)
 
 ![](https://gic.mx/GIC_Collect_Logo_128.png "GIC Collect Logo")
 
@@ -34,6 +41,14 @@ GIC Collect supports multimedia answers and questions via gps, images, audio, vi
 # Download the app from the apple store
 
 [https://apps.apple.com/mx/app/gic-collect/id1485932698](https://apps.apple.com/mx/app/gic-collect/id1485932698)
+
+# Complete GIC XLSForm Suite for iOS & Web
+
+- **GIC Collect (iOS)** — Offline ODK Collect & KoboToolbox compatible field data collection for iPhone & iPad: [App Store](https://apps.apple.com/us/app/gic-collect/id1485932698)
+- **GIC XLSForm Creation (iOS)** — Build, edit, and export XLSForms directly on iPhone & iPad: [App Store](https://apps.apple.com/us/app/gic-xlsform-creation/id6754113283)
+- **GIC XLSForm Recovery (iOS)** — Recover stuck or damaged XLSForm/ODK survey submissions from iOS devices: [App Store](https://apps.apple.com/us/app/gic-xlsform-recovery/id6754117644)
+- **GIC Forms Library (Free Web)** — 84,000+ free XLSForm & online form templates: [forms.gic.mx](https://forms.gic.mx/?utm_source=gic_mx&utm_medium=home_suite)
+- **Team & Organization Licenses (5+ iPhones)** — Multi-seat Apple Business Manager & invoice billing for NGOs, universities, and field teams: [collect@gic.mx](mailto:collect@gic.mx)
 
 # Contact
 
