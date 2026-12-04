@@ -1,0 +1,28 @@
+# GIC Collect
+
+> GIC Collect is an offline-first ODK/OpenRosa data collection app for iPhone and iPad. The GIC suite also includes XLSForm authoring and recovery apps, a catalog of 84,000+ free form templates, and Excel apps for Mexican businesses.
+
+## Apps
+
+- [GIC Collect](https://apps.apple.com/us/app/gic-collect/id1485932698): offline ODK Collect and KoboToolbox-compatible data collection for iPhone and iPad.
+- [GIC XLSForm Creation](https://apps.apple.com/us/app/gic-xlsform-creation/id6754113283): build XLSForms and publish to Google Forms, Tally, or Formbricks.
+- [GIC XLSForm Recovery](https://apps.apple.com/us/app/gic-xlsform-recovery/id6754117644): rebuild an editable XLSForm from deployed OpenRosa XML.
+
+## Sites
+
+- [GIC Collect home](https://gic.mx/): product overview, manuals, release notes, and privacy policy.
+- [GIC Forms](https://forms.gic.mx/): browse and preview 84,000+ form templates, with guides for ODK, Google Forms, Tally, and Formbricks.
+- [GIC Excel apps](https://excel.gic.mx/): ready-to-use Excel and .xlsm templates for expenses, inventory, HR, and operations.
+
+## Documentation
+
+- [GIC Collect manual (English)](https://gic.mx/GICCollectManualEnglish/ManualGICCollectEnglish.html)
+- [Manual de GIC Collect (Español)](https://gic.mx/GICCollectManualEspanol/ManualGICCollectEspanol.html)
+- [GIC XLSForm Creation guide (English)](https://gic.mx/GICCollectManualEnglish/Creation-ManualGICCollectEnglish.html)
+- [Guía de GIC XLSForm Creation (Español)](https://gic.mx/GICCollectManualEspanol/Creation-ManualGICCollectEspanol.html)
+- [Privacy policy](https://gic.mx/Privacy-Policy.html)
+- [Contact](https://gic.mx/Contact-Us.html)
+
+## Contact
+
+- Email: collect@gic.mx
