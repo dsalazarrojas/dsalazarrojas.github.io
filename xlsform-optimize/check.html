@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Free XLSForm check — GIC XLSForm Optimize</title>
+<meta name="description" content="Drop an XLSForm .xlsx and see one real performance bottleneck plus how many more we found. No account, no install.">
+<link rel="canonical" href="https://gic.mx/xlsform-optimize/check.html">
+<style>
+:root{--ink:#10233b;--muted:#5b6b7f;--accent:#1f6feb;--accent2:#0f9d6c;--bg:#f5f7fa;--card:#fff;--line:#dfe6ee;--warn:#b26a00}
+*{box-sizing:border-box}
+body{margin:0;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;background:var(--bg);color:var(--ink);line-height:1.6}
+a{color:var(--accent)}
+.wrap{max-width:960px;margin:0 auto;padding:0 20px}
+header{background:#0b1a2b;color:#fff}
+header .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:14px 20px;flex-wrap:wrap}
+.brand{font-weight:700;letter-spacing:.2px}
+.brand span{color:#7fb2ff}
+nav a{color:#cfe0ff;text-decoration:none;margin-left:16px;font-size:14px}
+nav a:hover{color:#fff}
+.hero{padding:56px 0 32px;background:linear-gradient(160deg,#0b1a2b,#123a63 55%,#0f6b57);color:#fff}
+.hero h1{font-size:clamp(28px,5vw,44px);line-height:1.15;margin:0 0 14px}
+.hero p{font-size:clamp(16px,2.2vw,19px);color:#dbe7f7;max-width:720px;margin:0 0 24px}
+.badges{display:flex;gap:10px;flex-wrap:wrap}
+.badge{display:inline-flex;align-items:center;gap:8px;border:1px solid rgba(255,255,255,.35);border-radius:10px;padding:10px 14px;color:#fff;text-decoration:none;font-size:14px;background:rgba(255,255,255,.06)}
+.badge.soon{opacity:.75;cursor:default}
+.badge.primary{background:#fff;color:#0b1a2b;border-color:#fff;font-weight:600}
+section{padding:38px 0}
+h2{font-size:26px;margin:0 0 18px}
+h3{font-size:17px;margin:0 0 6px}
+.grid{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px}
+.card p{margin:0;color:var(--muted)}
+.steps{counter-reset:s;list-style:none;padding:0;margin:0;display:grid;gap:14px}
+.steps li{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px 20px}
+.steps b{display:block;margin-bottom:4px}
+.muted{color:var(--muted)}
+.price{display:flex;align-items:baseline;gap:8px;margin-bottom:8px}
+.price strong{font-size:28px}
+.price span{color:var(--muted);font-size:13px}
+ul.checks{list-style:none;padding:0;margin:0}
+ul.checks li{padding:6px 0 6px 26px;position:relative;color:var(--muted)}
+ul.checks li:before{content:"✓";position:absolute;left:0;color:var(--accent2);font-weight:700}
+details{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 18px;margin-bottom:10px}
+summary{cursor:pointer;font-weight:600}
+details p{margin:10px 0 0;color:var(--muted)}
+footer{background:#0b1a2b;color:#b9c8db;margin-top:20px;padding:30px 0}
+footer a{color:#cfe0ff;text-decoration:none}
+footer .cols{display:flex;gap:24px;flex-wrap:wrap;justify-content:space-between}
+footer small{display:block;margin-top:18px;color:#8ea2ba}
+.lang{font-size:13px;color:#8ea2ba}
+.lang a{color:#cfe0ff;margin-right:10px}
+.note{border-left:3px solid var(--warn);background:#fff8ec;color:#6a4a00;padding:12px 16px;border-radius:8px;margin-top:18px}
+table{width:100%;border-collapse:collapse;background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+th,td{padding:10px 12px;border-bottom:1px solid var(--line);text-align:left;font-size:14px;vertical-align:top}
+th{background:#eef3f9}
+@media (prefers-color-scheme:dark){
+:root{--ink:#e8eef7;--muted:#a4b3c6;--bg:#0d1420;--card:#141d2b;--line:#233146}
+th{background:#1a2536}
+.note{background:#2a2415;color:#f3d9a6}
+}
+
+.teaser-drop{border:2px dashed #9fb4cd;background:#fff;border-radius:16px;padding:34px 22px;text-align:center;cursor:pointer;transition:border-color .15s,background .15s}
+.teaser-drop:hover,.teaser-drop.over{border-color:var(--accent);background:#f0f6ff}
+.teaser-drop strong{display:block;font-size:18px;margin-bottom:6px}
+.teaser-drop span{color:var(--muted);font-size:14px}
+.teaser-drop input{display:none}
+.teaser-status{margin-top:14px;color:var(--muted);font-size:14px}
+.teaser-status.error{color:#b42318}
+.teaser-result{margin-top:22px;background:#fff;border:1px solid var(--line);border-radius:16px;padding:22px}
+.teaser-badge{display:inline-block;border-radius:999px;padding:5px 12px;font-size:13px;font-weight:700;letter-spacing:.02em}
+.teaser-badge.ok{background:#e8f7ef;color:#087443}
+.teaser-badge.warning{background:#fff4d6;color:#8a5a00}
+.teaser-badge.severe{background:#fde8e7;color:#b42318}
+.teaser-count{font-size:22px;font-weight:700;margin:12px 0 4px}
+.teaser-top{border-left:4px solid var(--accent);padding:12px 16px;background:#f7faff;border-radius:0 10px 10px 0;margin:16px 0}
+.teaser-top h3{margin:0 0 4px}
+.teaser-top p{margin:0;color:var(--muted)}
+.teaser-remaining{color:var(--muted);font-size:14px;margin:14px 0}
+.teaser-cta{display:flex;gap:10px;flex-wrap:wrap;margin-top:16px}
+.teaser-cta a{text-decoration:none}
+.teaser-privacy{font-size:13px;color:var(--muted);margin-top:14px}
+.bench-strip{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));margin:22px 0 6px}
+.bench-stat{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px 18px}
+.bench-stat strong{display:block;font-size:28px;line-height:1.1;color:var(--accent);margin-bottom:4px}
+.bench-stat.danger strong{color:#b42318}
+.bench-stat span{display:block;font-size:13px;color:var(--muted);line-height:1.4}
+</style>
+</head>
+<body>
+<header><div class="wrap"><div class="brand">GIC <span>Optimize</span></div>
+<nav><a href="index.html">Home</a><a href="check.html">Free check</a><a href="help.html">Help</a><a href="privacy.html">Privacy</a></nav></div></header>
+<section class="hero"><div class="wrap">
+<h1>Check an XLSForm before it reaches the field</h1>
+<p>Drop an .xlsx or .xml form to check both performance bottlenecks and hidden dead-end logic traps. No account, no install.</p>
+</div></section>
+<section><div class="wrap" id="teaser" data-endpoint="https://verify.gic.mx/verify/teaser">
+<div class="teaser-drop" id="teaser-drop" role="button" tabindex="0" aria-controls="teaser-file">
+<strong>Drop an XLSForm (.xlsx) or XForm (.xml) here</strong>
+<span>or click to choose a file (up to 15 MB). Processed in RAM and never stored.</span>
+<input id="teaser-file" type="file" accept=".xlsx,.xml,application/vnd.openxmlformats-officedocument.spreadsheetml.sheet,application/xml,text/xml">
+</div>
+<p class="teaser-status" id="teaser-status" aria-live="polite" hidden></p>
+<p class="teaser-privacy">Your form is processed strictly in memory and discarded immediately. We never store, log, or send it to any AI model. The mobile app runs 100% offline on your device.</p>
+<div class="teaser-result" id="teaser-result" hidden>
+  <span class="teaser-badge" id="teaser-badge"></span>
+  <div class="teaser-count" id="teaser-count"></div>
+  <div class="teaser-top"><h3 id="teaser-top-title"></h3><p id="teaser-top-message"></p></div>
+  <p class="teaser-remaining" id="teaser-logic" hidden></p>
+  <p class="teaser-remaining" id="teaser-remaining" hidden></p>
+  <div class="teaser-cta" id="teaser-cta" hidden>
+    <a class="badge primary" href="index.html?utm_source=gic_mx&utm_medium=site&utm_campaign=xlsform_optimize_launch">Get GIC XLSForm Optimize</a>
+    <a class="badge" href="index.html#pricing?utm_source=gic_mx&utm_medium=site&utm_campaign=xlsform_optimize_launch">See pricing</a>
+  </div>
+</div>
+<p class="teaser-privacy" id="teaser-filename"></p>
+<div class="bench-strip" aria-label="Real-world survey findings">
+  <div class="bench-stat danger"><strong>~10%</strong><span>of real field forms have hidden dead-end traps, circular loops, or unreachable branches — rising to <b>14% (1 in 7)</b> in complex 50+ question surveys.</span></div>
+  <div class="bench-stat"><strong>35%</strong><span>have mobile performance bottlenecks (uncompressed photos without <code>max-pixels</code>, repeat calculations, or volatile formulas) — <b>40%</b> in complex forms.</span></div>
+  <div class="bench-stat"><strong>43%</strong><span>of complex field surveys (50+ questions) fail at least one performance or deep-logic check before deployment.</span></div>
+</div>
+</div></section>
+<section><div class="wrap">
+<h2>What the full app adds</h2>
+<div class="grid">
+<div class="card"><h3>Full breakdown &amp; logic proof</h3><p>Every performance bottleneck and hidden dead-end trap with its exact field, row, and how to fix it — 100% offline.</p></div>
+<div class="card"><h3>Safe auto-fixes</h3><p>Externalize large choice lists, set image max-pixels and freeze volatile calculations, with a tested package.</p></div>
+<div class="card"><h3>Target checks</h3><p>ODK Central, ODK Collect, KoboToolbox, KoboCollect, Enketo and GIC Collect.</p></div>
+</div>
+</div></section>
+<footer><div class="wrap">
+<div class="cols"><div><a href="index.html">Home</a> · <a href="help.html">Help</a> · <a href="privacy.html">Privacy</a></div></div>
+<p class="muted" style="color:#b9c8db">Write to collect@gic.mx with the subject prefix [Optimize].</p>
+<small>© 2026 Grupo Imaginación Cibernética, SA de CV</small>
+</div></footer>
+<script src="assets/teaser-ui.js"></script>
+</body>
+</html>

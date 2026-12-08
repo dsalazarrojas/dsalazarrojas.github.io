@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>GIC XLSForm Optimize — encontre e corrija XLSForm caros</title>
+<meta name="description" content="Analise um XLSForm offline, entenda o que o deixa lento ou pesado e exporte uma revisão testada com os arquivos para ODK Central, KoboToolbox ou GIC Collect.">
+<link rel="canonical" href="https://gic.mx/xlsform-optimize/pt/">
+<link rel="alternate" hreflang="en" href="https://gic.mx/xlsform-optimize/">
+<link rel="alternate" hreflang="es" href="https://gic.mx/xlsform-optimize/es/">
+<link rel="alternate" hreflang="fr" href="https://gic.mx/xlsform-optimize/fr/">
+<link rel="alternate" hreflang="pt" href="https://gic.mx/xlsform-optimize/pt/">
+<style>
+:root{--ink:#10233b;--muted:#5b6b7f;--accent:#1f6feb;--accent2:#0f9d6c;--bg:#f5f7fa;--card:#fff;--line:#dfe6ee;--warn:#b26a00}
+*{box-sizing:border-box}
+body{margin:0;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;background:var(--bg);color:var(--ink);line-height:1.6}
+a{color:var(--accent)}
+.wrap{max-width:960px;margin:0 auto;padding:0 20px}
+header{background:#0b1a2b;color:#fff}
+header .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:14px 20px;flex-wrap:wrap}
+.brand{font-weight:700;letter-spacing:.2px}
+.brand span{color:#7fb2ff}
+nav a{color:#cfe0ff;text-decoration:none;margin-left:16px;font-size:14px}
+nav a:hover{color:#fff}
+.hero{padding:56px 0 32px;background:linear-gradient(160deg,#0b1a2b,#123a63 55%,#0f6b57);color:#fff}
+.hero h1{font-size:clamp(28px,5vw,44px);line-height:1.15;margin:0 0 14px}
+.hero p{font-size:clamp(16px,2.2vw,19px);color:#dbe7f7;max-width:720px;margin:0 0 24px}
+.badges{display:flex;gap:10px;flex-wrap:wrap}
+.badge{display:inline-flex;align-items:center;gap:8px;border:1px solid rgba(255,255,255,.35);border-radius:10px;padding:10px 14px;color:#fff;text-decoration:none;font-size:14px;background:rgba(255,255,255,.06)}
+.badge.soon{opacity:.75;cursor:default}
+.badge.primary{background:#fff;color:#0b1a2b;border-color:#fff;font-weight:600}
+section{padding:38px 0}
+h2{font-size:26px;margin:0 0 18px}
+h3{font-size:17px;margin:0 0 6px}
+.grid{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px}
+.card p{margin:0;color:var(--muted)}
+.steps{counter-reset:s;list-style:none;padding:0;margin:0;display:grid;gap:14px}
+.steps li{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px 20px}
+.steps b{display:block;margin-bottom:4px}
+.muted{color:var(--muted)}
+.price{display:flex;align-items:baseline;gap:8px;margin-bottom:8px}
+.price strong{font-size:28px}
+.price span{color:var(--muted);font-size:13px}
+ul.checks{list-style:none;padding:0;margin:0}
+ul.checks li{padding:6px 0 6px 26px;position:relative;color:var(--muted)}
+ul.checks li:before{content:"✓";position:absolute;left:0;color:var(--accent2);font-weight:700}
+details{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 18px;margin-bottom:10px}
+summary{cursor:pointer;font-weight:600}
+details p{margin:10px 0 0;color:var(--muted)}
+footer{background:#0b1a2b;color:#b9c8db;margin-top:20px;padding:30px 0}
+footer a{color:#cfe0ff;text-decoration:none}
+footer .cols{display:flex;gap:24px;flex-wrap:wrap;justify-content:space-between}
+footer small{display:block;margin-top:18px;color:#8ea2ba}
+.lang{font-size:13px;color:#8ea2ba}
+.lang a{color:#cfe0ff;margin-right:10px}
+.note{border-left:3px solid var(--warn);background:#fff8ec;color:#6a4a00;padding:12px 16px;border-radius:8px;margin-top:18px}
+table{width:100%;border-collapse:collapse;background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+th,td{padding:10px 12px;border-bottom:1px solid var(--line);text-align:left;font-size:14px;vertical-align:top}
+th{background:#eef3f9}
+@media (prefers-color-scheme:dark){
+:root{--ink:#e8eef7;--muted:#a4b3c6;--bg:#0d1420;--card:#141d2b;--line:#233146}
+th{background:#1a2536}
+.note{background:#2a2415;color:#f3d9a6}
+}
+</style>
+</head>
+<body><header><div class="wrap">
+<div class="brand">GIC <span>Optimize</span></div>
+<nav>
+<a href="#how">Como funciona</a>
+<a href="check.html">Verificação grátis</a>
+<a href="#pricing">Preços</a>
+<a href="#faq">Perguntas</a>
+<a href="privacy.html">Privacidade</a>
+</nav>
+</div></header>
+<div class="hero"><div class="wrap">
+<h1>Saiba por que seu formulário está lento antes de a equipe ir a campo.</h1>
+<p>O GIC XLSForm Optimize lê seu XLSForm do Excel, explica o que o deixa pesado ou lento e exporta uma revisão limpa com todos os arquivos de que o formulário precisa. A análise é gratuita, local e funciona sem conexão.</p>
+<div class="badges">
+<a class="badge primary" href="check.html">Verificar um formulário grátis</a>
+<span class="badge soon">&#63743; iPhone e iPad — em breve</span>
+<span class="badge soon">&#9654; Android — em breve</span>
+<a class="badge" href="../shared/sample_household_survey.xlsx" download>Ver um relatório de exemplo</a>
+</div>
+</div></div>
+
+<section id="how"><div class="wrap">
+<h2>Como funciona</h2>
+<ol class="steps">
+<li><b>1. Abra a pasta de trabalho</b><span class="muted">Escolha o .xlsx em Arquivos ou Drive, ou compartilhe de outro aplicativo. Arquivos .xls antigos são analisados e você recebe a orientação para salvar um .xlsx limpo.</span></li>
+<li><b>2. Leia o diagnóstico</b><span class="muted">OK, Aviso ou Grave, com a planilha, a linha e o motivo exatos. Achados corrigíveis ficam separados dos que só precisam de revisão, e cada um explica seu impacto.</span></li>
+<li><b>3. Exporte o pacote</b><span class="muted">Escolha o destino de implantação, revise as mudanças e os arquivos, e compartilhe o pacote: pasta otimizada, CSVs gerados, seus anexos e um relatório em texto.</span></li>
+</ol>
+</div></section>
+
+<section><div class="wrap">
+<h2>O que a primeira versão corrige</h2>
+<div class="grid">
+<div class="card"><h3>Listas de opções muito grandes</h3><p>Listas grandes passam para arquivos CSV UTF-8 e suas perguntas viram select_one_from_file, o padrão que ODK e Kobo tratam melhor. Valores, ordem, rótulos, filtros e idiomas são preservados.</p></div>
+<div class="card"><h3>Todo o resto, explicado</h3><p>Imagens sem max-pixels, cálculos voláteis, repetições profundas, páginas cheias, expressões longas, consultas, listas sem uso e mídia ausente são reportados com a linha e uma nota honesta quando a correção não é segura para automatizar.</p></div>
+<div class="card"><h3>O que ele não faz</h3>
+<ul class="checks">
+<li>Nunca envia sua pasta de trabalho para analisar.</li>
+<li>Nunca executa macros nem avalia fórmulas.</li>
+<li>Nunca altera seu arquivo original: as exportações são pacotes novos.</li>
+<li>Nunca promete velocidade que não tenha medido no seu destino.</li>
+</ul></div>
+</div>
+</div></section>
+
+<section id="pricing"><div class="wrap">
+<h2>Preços</h2>
+<div class="grid">
+<div class="card"><div class="price"><strong>Grátis</strong></div><p>Diagnósticos teaser ilimitados: gravidade, total de problemas e um achado principal.</p></div>
+<div class="card"><div class="price"><strong>US$ 4,99</strong><span>3 forms</span></div><p>Pacote de 3 formulários. Um crédito por formulário novo; revisões de um formulário desbloqueado são sempre grátis.</p></div>
+</div>
+<p class="muted" style="margin-top:14px;font-size:14px">Os preços aparecem na loja na sua moeda local com impostos. Os créditos não expiram. As compras são restauradas em um aparelho novo com a mesma conta.</p>
+</div></section>
+
+<section id="faq"><div class="wrap">
+<h2>Perguntas</h2>
+<details><summary>Preciso de uma conta?</summary><p>Não é preciso conta. O teaser gratuito mostra gravidade, total de problemas e um achado principal. Desbloqueie o diagnóstico completo com um pacote ou Unlimited Pro; sem login.</p></details><details><summary>Quais destinos são compatíveis?</summary><p>ODK Central com ODK Collect, KoboToolbox com KoboCollect e KoboToolbox com Enketo são validados para listas de opções externas. O destino GIC Collect começa em modo somente leitura até passar nos testes de execução.</p></details><details><summary>E os arquivos .xls antigos?</summary><p>O .xls é analisado e reportado, mas não é convertido. Se a pasta precisa da correção, salve como .xlsx no Excel ou LibreOffice; assim cada parte do arquivo é preservada.</p></details><details><summary>E se a compra não chegar?</summary><p>Use Restaurar compras. O RevenueCat verifica a transação com a loja e o registro adiciona os créditos. Pagamentos pendentes aparecem como pendentes e são somados quando a loja confirma.</p></details><details><summary>Posso usar sem comprar créditos?</summary><p>Sim. O diagnóstico teaser é grátis e ilimitado. Um pacote ou Unlimited Pro revela o diagnóstico completo e a exportação de um formulário novo.</p></details>
+</div></section>
+
+<footer><div class="wrap">
+<div class="cols">
+<div><a href="help.html">Ajuda</a> · <a href="privacy.html">Privacidade</a> · <a href="account-deletion.html">Apagar dados locais</a></div>
+<div class="lang">Idiomas: <a href="/xlsform-optimize/" hreflang="en">EN</a> <a href="/xlsform-optimize/es/" hreflang="es">ES</a> <a href="/xlsform-optimize/fr/" hreflang="fr">FR</a> <a href="/xlsform-optimize/pt/" hreflang="pt">PT</a></div>
+</div>
+<p class="muted" style="color:#b9c8db">Escreva para collect@gic.mx com o assunto [Optimize].</p>
+<small>© 2026 Grupo Imaginación Cibernética, SA de CV</small>
+</div></footer>
+</body>
+</html>
