@@ -85,6 +85,7 @@ th{background:#1a2536}
 .bench-stat strong{display:block;font-size:28px;line-height:1.1;color:var(--accent);margin-bottom:4px}
 .bench-stat.danger strong{color:#b42318}
 .bench-stat span{display:block;font-size:13px;color:var(--muted);line-height:1.4}
+.bench-example{margin:14px 0 4px;padding:12px 14px;border-left:3px solid #e0a43a;background:rgba(224,164,58,.08);border-radius:6px;line-height:1.5}
 </style>
 </head>
 <body>
@@ -119,7 +120,8 @@ th{background:#1a2536}
   <div class="bench-stat"><strong>1 in 6</strong><span>forms takes photos without <code>max-pixels</code>. Full-size photos bloat uploads and can crash low-end phones.</span></div>
   <div class="bench-stat"><strong>Over 1 in 4</strong><span>large field forms fails at least one performance or logic check.</span></div>
 </div>
-<p class="teaser-privacy">Based on 167 real field forms from 2026, counted once each.</p>
+<p class="bench-example"><b>A real example:</b> a household survey accepted <b>0</b> for the number of households on a plot, then required the number of connections to be between <b>1</b> and that number. With 0 households, no answer is valid, and the enumerator cannot finish the interview.</p>
+<p class="teaser-privacy">Based on 167 distinct forms that GIC Collect users sent to our support team in 2026. Every logic finding was checked by hand.</p>
 </div></section>
 <section><div class="wrap">
 <h2>What the full app adds</h2>
