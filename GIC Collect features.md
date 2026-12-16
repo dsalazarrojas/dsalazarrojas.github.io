@@ -1,4 +1,6 @@
-# GIC Collect 1.0.14
+# GIC Collect
+
+> **Download GIC Collect for iPhone and iPad:** [App Store](https://apps.apple.com/app/id1485932698) · [gic.mx home](https://gic.mx/)
 
 [GIC Collect examples](https://github.com/dsalazarrojas/Odk-Collect-for-IOS/tree/master/examples)
 
