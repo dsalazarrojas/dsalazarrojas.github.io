@@ -1,7 +1,8 @@
 theme: jekyll-theme-slate
 title: "GIC Collect"
 google_analytics: G-BKTE0ZHPNS
-url: "https://gic.mx"
+# url removed 2026-12-15: gic.mx is served from dsalazarrojas/Odk-Collect-for-IOS (docs/).
+# This repo is a dormant copy; do not claim the domain here.
 description: "GIC Collect for iOS: offline ODK and XLSForm data collection, 84,000+ free form templates, and Excel apps for Mexican businesses."
 plugins:
   - jekyll-sitemap
