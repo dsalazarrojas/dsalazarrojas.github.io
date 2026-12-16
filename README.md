@@ -4,6 +4,8 @@ description: "Download GIC Collect for iPhone & iPad: offline ODK Collect & Kobo
 permalink: /
 ---
 
+> **Not the live site.** gic.mx is served from dsalazarrojas/Odk-Collect-for-IOS (docs/). Do not edit site copy here; changes here do not reach gic.mx. This repo is a dormant copy kept for history.
+
 # GIC Collect for iOS — Compatible with ODK Collect & XLSForms
 
 [Download GIC Collect (App Store)](https://apps.apple.com/us/app/gic-collect/id1485932698) · [84,000+ Free XLSForm Templates](https://forms.gic.mx/?utm_source=gic_mx&utm_medium=home) · [Excel apps for business](https://excel.gic.mx/) · [Télécharger ODK Collect pour iPhone (FR)](https://gic.mx/Odk-Collect-for-IOS/telecharger-odk-collect-iphone.html)
