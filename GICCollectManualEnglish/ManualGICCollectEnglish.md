@@ -1,3 +1,20 @@
+---
+title: "Connect GIC Collect to your server — ODK Central, KoboToolbox, Ona"
+description: "Connect GIC Collect for iPhone and iPad to ODK Central, KoboToolbox, Ona or ODK Aggregate, like Android ODK Collect. Your credentials go only to your own server, never to GIC."
+---
+
+# Connect GIC Collect to your server
+
+**GIC Collect works with ODK Central, KoboToolbox, Ona and ODK Aggregate servers, like ODK Collect on Android.** Forms developed for ODK Collect work mostly without changes. Your server username and password go only to your own server — never to GIC.
+
+[Download GIC Collect on the App Store](https://apps.apple.com/app/id1485932698) · [Jump to: Connecting to a server](#connecting-to-a-server-with-gic-collect)
+
+**Quick steps:** gear icon next to Main Menu → cloud icon → choose "Server (ODK Aggregate, KoboToolbox, Enketo, or Ona.io)" → enter server URL, username and password → accept. The app connects and lets you download forms.
+
+**Common errors:** wrong server address, wrong username or password, or no connectivity. Check the URL your form administrator gave you first.
+
+---
+
 # What’s new
 
 Keep informed of our news about the app and special offers
