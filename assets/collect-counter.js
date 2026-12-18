@@ -43,7 +43,7 @@
   var RULES = [
     { re: /[Mm]ore than 1 million (forms sent (?:from GIC Collect )?since January 2024)/, locale: 'en-GB', num: 'en-US',
       out: function (m, n, d) { return n + ' ' + m[1] + ' (updated ' + d + ')'; } },
-    { re: /Más de 1 millón de (formularios enviados desde GIC Collect desde enero de 2024)/, locale: 'es', num: 'es',
+    { re: /Más de 1 millón de (formularios enviados desde GIC Collect desde enero de 2024)/, locale: 'es-MX', num: 'es-MX',
       out: function (m, n, d) { return n + ' ' + m[1] + ' (actualizado el ' + d + ')'; } }
   ];
 
