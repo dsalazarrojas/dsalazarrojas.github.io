@@ -1,6 +1,6 @@
 # Conecta GIC Collect a tu servidor
 
-Más de 1.3 millones de formularios llenados en GIC Collect este año, enviados a ODK Central, KoboToolbox, Ona y otros servidores. Tus credenciales van solo a tu propio servidor, nunca a GIC.
+**En iPhone y iPad desde noviembre de 2019.** Más de 1 millón de formularios enviados desde GIC Collect desde enero de 2024, a ODK Central, KoboToolbox, Ona y otros servidores. Tus credenciales van solo a tu propio servidor, nunca a GIC.
 
 ---
 
