@@ -12,7 +12,7 @@ hreflang_fr: https://gic.mx/Odk-Collect-for-IOS/telecharger-odk-collect-iphone.h
 
 [**Download GIC Collect on the App Store**](https://apps.apple.com/app/id1485932698)
 
-More than 1.3 million forms filled in GIC Collect this year, sent to ODK Central, KoboToolbox, Ona and other servers.
+**On iPhone and iPad since November 2019.** More than 1 million forms sent from GIC Collect since January 2024, to ODK Central, KoboToolbox, Ona and other servers.
 
 [Download GIC Collect (App Store)](https://apps.apple.com/us/app/gic-collect/id1485932698) · [84,000+ Free XLSForm Templates](https://forms.gic.mx/?utm_source=gic_mx&utm_medium=home) · [Excel apps for business](https://excel.gic.mx/) · [Télécharger ODK Collect pour iPhone (FR)](https://gic.mx/Odk-Collect-for-IOS/telecharger-odk-collect-iphone.html)
 

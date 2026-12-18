@@ -7,7 +7,7 @@ description: "Connect GIC Collect for iPhone and iPad to ODK Central, KoboToolbo
 
 **GIC Collect works with ODK Central, KoboToolbox, Ona and ODK Aggregate servers, like ODK Collect on Android.** Forms developed for ODK Collect work mostly without changes. Your server username and password go only to your own server — never to GIC.
 
-More than 1.3 million forms filled in GIC Collect this year, sent to ODK Central, KoboToolbox, Ona and other servers.
+**On iPhone and iPad since November 2019.** More than 1 million forms sent from GIC Collect since January 2024, to ODK Central, KoboToolbox, Ona and other servers.
 
 [Download GIC Collect on the App Store](https://apps.apple.com/app/id1485932698) · [Jump to: Connecting to a server](#connecting-to-a-server-with-gic-collect)
 
