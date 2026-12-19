@@ -1,6 +1,6 @@
 ---
-title: "ODK Collect for iOS (iPhone & iPad) & XLSForm Suite"
-description: "Download GIC Collect for iPhone & iPad: offline ODK Collect & KoboToolbox compatible app with XLSForm support, plus GIC XLSForm Creation, Recovery, and 84,000+ free form templates."
+title: "GIC Collect — ODK Collect for iOS (iPhone & iPad)"
+description: "GIC Collect is the ODK Collect app for iPhone & iPad. Download GIC Collect for iPhone & iPad: offline ODK Collect & KoboToolbox compatible app with XLSForm support, plus GIC XLSForm Creation, Recovery, and 84,000+ free form templates."
 permalink: /
 hreflang_en: https://gic.mx/
 hreflang_fr: https://gic.mx/Odk-Collect-for-IOS/telecharger-odk-collect-iphone.html
