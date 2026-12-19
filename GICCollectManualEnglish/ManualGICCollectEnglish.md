@@ -9,7 +9,7 @@ description: "Connect GIC Collect for iPhone and iPad to ODK Central, KoboToolbo
 
 **On iPhone and iPad since November 2019.** More than 1 million forms sent from GIC Collect since January 2024, to ODK Central, KoboToolbox, Ona and other servers.
 
-[Download GIC Collect on the App Store](https://apps.apple.com/app/id1485932698) · [Jump to: Connecting to a server](#connecting-to-a-server-with-gic-collect)
+[GIC Collect homepage](https://gic.mx/) · [Download GIC Collect on the App Store](https://apps.apple.com/app/id1485932698) · [Jump to: Connecting to a server](#connecting-to-a-server-with-gic-collect)
 
 **Quick steps:** gear icon next to Main Menu → cloud icon → choose "Server (ODK Aggregate, KoboToolbox, Enketo, or Ona.io)" → enter server URL, username and password → accept. The app connects and lets you download forms.
 
