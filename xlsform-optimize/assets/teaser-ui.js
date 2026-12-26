@@ -9,9 +9,42 @@
 
   function byId(id) { return document.getElementById(id); }
 
+  // Anonymous daily totals on f.gic.mx: only an event name leaves the page,
+  // never the file, its name or anything found in it.
+  function countEvent(event) {
+    try {
+      var query = new URLSearchParams(window.location.search);
+      if (query.get("qa") === "1" || query.get("src") === "qa") return;
+      try { if (window.localStorage.getItem("gic-analytics-qa") === "1") return; } catch (_) {}
+      var url = "https://f.gic.mx/e";
+      var body = JSON.stringify({ site: "checker", event: event });
+      try {
+        if (navigator.sendBeacon && navigator.sendBeacon(url, new Blob([body], { type: "text/plain;charset=UTF-8" }))) return;
+      } catch (_) {}
+      fetch(url, { method: "POST", body: body, keepalive: true, credentials: "omit", referrerPolicy: "no-referrer" })
+        .catch(function () {});
+    } catch (_) {
+      // Counting must never break the check.
+    }
+  }
+
+  // A file that was not scanned, or a partial check with nothing found, is
+  // neither clean nor a finding.
+  function countResult(data) {
+    if (data.tooLargeForScan) return;
+    if (data.severity === "not_built" || Number(data.issueCount) > 0) countEvent("result_findings");
+    else if (data.coverage !== "partial") countEvent("result_clean");
+  }
+
   document.addEventListener("DOMContentLoaded", function () {
     var root = byId("teaser");
     if (!root) return;
+    countEvent("page_open");
+    document.addEventListener("click", function (event) {
+      var link = event.target && event.target.closest &&
+        event.target.closest('a[data-store-platform], a[href*="apps.apple.com"], a[href*="play.google.com"]');
+      if (link) countEvent("store_click");
+    });
     var endpoint = root.getAttribute("data-endpoint") || "";
     var drop = byId("teaser-drop");
     var input = byId("teaser-file");
@@ -114,6 +147,7 @@
       busy = true;
       result.hidden = true;
       setStatus("Scanning in memory…", false);
+      countEvent("check_started");
       fetch(endpoint, {
         method: "POST",
         headers: {
@@ -131,7 +165,9 @@
       }).then(function (data) {
         setStatus("", false);
         showResult(data);
+        countResult(data);
       }).catch(function (error) {
+        countEvent("check_error");
         fail(error && error.message ? error.message : "The web check is temporarily unavailable. Use the GIC XLSForm Optimize app.");
       }).finally(function () {
         busy = false;
